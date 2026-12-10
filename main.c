@@ -499,7 +499,7 @@ __forceinline static int xmain(int argc, char* argv[]) {
     size_t originalSize;
     char error[256];
 
-    printf("rmpdata (c) 2026 jdp1024.\n\n");
+    printf("rmpdata by jdp1024\n\n");
 
     if (argc != 2) {
         fprintf(stderr, "Usage: rmpdata <pe_file>\n");
